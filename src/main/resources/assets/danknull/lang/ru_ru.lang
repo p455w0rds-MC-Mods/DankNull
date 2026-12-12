@@ -259,7 +259,6 @@ key.dankVoid.placeAction=Действие размещения
 key.dankVoid.oreDictAction=Действие словаря руд
 key.dankVoid.selectAction=Действие выбора
 key.dankVoid.openDank=Открыть Dank
-key.dankVoid.pickBlock=Выбрать блок в Dank
 key.dankVoid.nextItem=Следующий предмет
 key.dankVoid.previousItem=Предыдущий предмет
 key.dankVoid.toggleHud=Переключить HUD

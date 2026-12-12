@@ -10,10 +10,6 @@ import net.minecraft.util.ResourceLocation;
 
 public class GlintEffectRenderer {
 
-    public static void apply(final IBakedModel model, final int damage) {
-        apply(model, damage, 3000L);
-    }
-
     public static void apply(final IBakedModel model, final int damage, final long periodMs) {
         GlStateManager.enableAlpha();
         GlStateManager.enableBlend();
@@ -67,10 +63,6 @@ public class GlintEffectRenderer {
         Minecraft.getMinecraft().getTextureManager().getTexture(TextureMap.LOCATION_BLOCKS_TEXTURE).setBlurMipmap(false,
                 true);
         Minecraft.getMinecraft().getTextureManager().bindTexture(TextureMap.LOCATION_BLOCKS_TEXTURE);
-    }
-
-    public static void apply2(final IBakedModel model, final int color) {
-        applySuperShine(model, color, 3000L);
     }
 
     public static void applySuperShine(final IBakedModel model, final int color, final long periodMs) {

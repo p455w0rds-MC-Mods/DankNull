@@ -6,7 +6,7 @@ As always, make a backup!
 
 v2.0.0 is a rewrite of the mod with several new features and changes, with quite a few changes to the NBT data for the dank. In existing worlds, the dank inventory will be preserved, but custom extraction/placement modes will be reset will default to being able to remove All items. It's possible that things will change before the full release. 
 
-The config has been overhauled. If you're upgrading from a previous version of this mod, I'd suggest deleting DankVoid.cfg and let it get recreated. Unfortunately, custom settings will need to be set again.
+The config has been overhauled. If you're upgrading from a previous version of this mod, I'd suggest deleting DankVoid.cfg and let it get recreated. Unfortunately, custom settings will need to be set again. If you prefer something like the old tooltips/HUD, there are config options for that. 
 
 If the modpack previously changed the recipes, legacyRecipes needs to be set to ```true``` to restore them. If the modpack previously changed the slot sizes (for example, E2EE), then you'll get an error about a script not working on world load in the chat and the sizes should be changed via the config. If you upgraded from /dank/null or a previous version of this mod individually (it didn't come as part of a modpack) you can ignore this error. 
 

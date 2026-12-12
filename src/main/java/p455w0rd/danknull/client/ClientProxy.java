@@ -6,7 +6,6 @@ import org.lwjgl.input.Mouse;
 import net.minecraft.block.state.IBlockState;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.entity.EntityPlayerSP;
-import net.minecraft.client.settings.KeyBinding;
 import net.minecraft.item.ItemStack;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.RayTraceResult;
@@ -91,10 +90,7 @@ public class ClientProxy extends CommonProxy {
             final int keyCode = key == 0 ? Keyboard.getEventCharacter() + 256 : key;
             final Minecraft mc = Minecraft.getMinecraft();
             if (tryPickDankBlock(mc, keyCode)) {
-                final KeyBinding vanillaPickBlock = mc.gameSettings.keyBindPickBlock;
-                if (vanillaPickBlock.isActiveAndMatches(keyCode)) {
-                    vanillaPickBlock.isPressed();
-                }
+                mc.gameSettings.keyBindPickBlock.isPressed();
             } else {
                 handleInput(keyCode);
             }
@@ -138,7 +134,8 @@ public class ClientProxy extends CommonProxy {
                 Config.Misc.setSneakClickOpening(enabled);
                 player.sendStatusMessage(new TextComponentTranslation("message.dankVoid.sneakClickOpening",
                         new TextComponentTranslation(enabled ? "tooltip.dankVoid.value.enabled"
-                                : "tooltip.dankVoid.value.disabled")), true);
+                                : "tooltip.dankVoid.value.disabled")),
+                        true);
             }
         }
     }
@@ -146,7 +143,8 @@ public class ClientProxy extends CommonProxy {
     private static boolean tryPickDankBlock(final Minecraft mc, final int keyCode) {
         final EntityPlayerSP player = mc.player;
         final RayTraceResult target = mc.objectMouseOver;
-        if (!KeyBindings.matchesPickBlock(keyCode) || mc.currentScreen != null || !mc.inGameHasFocus
+        if (!mc.gameSettings.keyBindPickBlock.isActiveAndMatches(keyCode) || mc.currentScreen != null
+                || !mc.inGameHasFocus
                 || player == null || player.isSpectator() || player.isHandActive()
                 || target == null || target.typeOfHit != RayTraceResult.Type.BLOCK) {
             return false;
@@ -185,7 +183,8 @@ public class ClientProxy extends CommonProxy {
 
     private static int getHeldDankSlot(final EntityPlayerSP player) {
         return player.getHeldItemMainhand().getItem() instanceof ItemDankNull
-                ? player.inventory.currentItem : ItemDankNull.OFFHAND_SLOT;
+                ? player.inventory.currentItem
+                : ItemDankNull.OFFHAND_SLOT;
     }
 
     @SubscribeEvent

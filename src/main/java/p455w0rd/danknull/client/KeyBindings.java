@@ -14,18 +14,6 @@ import p455w0rd.danknull.client.gui.GuiDankNull;
 public final class KeyBindings {
 
     private static final int MIDDLE_MOUSE_BUTTON = -98;
-    private static final IKeyConflictContext PICK_BLOCK_CONTEXT = new IKeyConflictContext() {
-        @Override
-        public boolean isActive() {
-            // The input handlers read this binding directly, leaving Forge's press queue available for fallback.
-            return false;
-        }
-
-        @Override
-        public boolean conflicts(final IKeyConflictContext other) {
-            return false;
-        }
-    };
     private static final IKeyConflictContext SORT_CONTEXT = new IKeyConflictContext() {
         @Override
         public boolean isActive() {
@@ -49,8 +37,6 @@ public final class KeyBindings {
             "key.dankVoid.selectAction", KeyConflictContext.GUI, Keyboard.KEY_C, "key.categories.dankVoid");
     public static final KeyBinding OPEN_DANK = new KeyBinding("key.dankVoid.openDank", KeyConflictContext.IN_GAME,
             Keyboard.KEY_NONE, "key.categories.dankVoid");
-    public static final KeyBinding PICK_BLOCK = new KeyBinding("key.dankVoid.pickBlock", PICK_BLOCK_CONTEXT,
-            MIDDLE_MOUSE_BUTTON, "key.categories.dankVoid");
     public static final KeyBinding NEXT_ITEM = new KeyBinding("key.dankVoid.nextItem", KeyConflictContext.IN_GAME,
             Keyboard.KEY_NONE, "key.categories.dankVoid");
     public static final KeyBinding PREVIOUS_ITEM = new KeyBinding("key.dankVoid.previousItem",
@@ -76,7 +62,6 @@ public final class KeyBindings {
         ClientRegistry.registerKeyBinding(ORE_DICT);
         ClientRegistry.registerKeyBinding(SELECTION);
         ClientRegistry.registerKeyBinding(OPEN_DANK);
-        ClientRegistry.registerKeyBinding(PICK_BLOCK);
         ClientRegistry.registerKeyBinding(NEXT_ITEM);
         ClientRegistry.registerKeyBinding(PREVIOUS_ITEM);
         ClientRegistry.registerKeyBinding(TOGGLE_HUD);
@@ -85,11 +70,6 @@ public final class KeyBindings {
         ClientRegistry.registerKeyBinding(SORT_ACTION);
         ClientRegistry.registerKeyBinding(REORDER);
         ClientRegistry.registerKeyBinding(DELETE_SLOT);
-    }
-
-    public static boolean matchesPickBlock(final int keyCode) {
-        return keyCode != Keyboard.KEY_NONE && keyCode == PICK_BLOCK.getKeyCode()
-                && PICK_BLOCK.getKeyModifier().isActive(KeyConflictContext.IN_GAME);
     }
 
     public static boolean isExtractionHeld() {

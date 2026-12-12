@@ -259,7 +259,6 @@ key.dankVoid.placeAction=Comando di piazzamento
 key.dankVoid.oreDictAction=Comando del dizionario dei minerali
 key.dankVoid.selectAction=Comando di selezione
 key.dankVoid.openDank=Apri Dank
-key.dankVoid.pickBlock=Seleziona il blocco nel Dank
 key.dankVoid.nextItem=Oggetto successivo
 key.dankVoid.previousItem=Oggetto precedente
 key.dankVoid.toggleHud=Mostra o nascondi HUD

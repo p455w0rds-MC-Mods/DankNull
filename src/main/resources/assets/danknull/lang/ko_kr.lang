@@ -259,7 +259,6 @@ key.dankVoid.placeAction=배치 동작
 key.dankVoid.oreDictAction=광물 사전 동작
 key.dankVoid.selectAction=선택 동작
 key.dankVoid.openDank=Dank 열기
-key.dankVoid.pickBlock=Dank에서 블록 선택
 key.dankVoid.nextItem=다음 아이템
 key.dankVoid.previousItem=이전 아이템
 key.dankVoid.toggleHud=HUD 표시 전환
