@@ -22,7 +22,7 @@ import net.minecraftforge.fml.relauncher.Side;
 import p455w0rd.danknull.DankNull;
 import p455w0rd.danknull.core.CommonProxy;
 import p455w0rd.danknull.core.config.Config;
-import p455w0rd.danknull.init.ModIntegration;
+import p455w0rd.danknull.core.integration.ModIntegration;
 import p455w0rd.danknull.inventory.DankNullHandler;
 import p455w0rd.danknull.items.ItemDankNull;
 import p455w0rd.danknull.network.PacketHandler;

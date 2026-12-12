@@ -8,7 +8,7 @@ import net.minecraftforge.fml.common.registry.GameRegistry;
 import p455w0rd.danknull.blocks.BlockDankNullDock;
 import p455w0rd.danknull.blocks.tiles.TileDankNullDock;
 import p455w0rd.danknull.core.config.Config;
-import p455w0rd.danknull.init.ModIntegration;
+import p455w0rd.danknull.core.integration.ModIntegration;
 import p455w0rd.danknull.network.PacketHandler;
 
 public class CommonProxy {

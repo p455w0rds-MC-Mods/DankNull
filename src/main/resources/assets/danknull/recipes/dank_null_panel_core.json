@@ -7,8 +7,8 @@
   ],
   "key": {
     "a": {
-      "type": "forge:ore_dict",
-      "ore": "blockCoal"
+      "item": "minecraft:coal",
+      "data": 0
     }
   },
   "result": {

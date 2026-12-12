@@ -1,13 +1,7 @@
-package p455w0rd.danknull.init;
+package p455w0rd.danknull.core.integration;
 
 import net.minecraftforge.fml.common.Loader;
 import p455w0rd.danknull.DankNull;
-import p455w0rd.danknull.core.integration.BogoSorter;
-import p455w0rd.danknull.core.integration.ItemScroller;
-import p455w0rd.danknull.core.integration.MouseTweaks;
-import p455w0rd.danknull.core.integration.TOP;
-import p455w0rd.danknull.core.integration.WAILA;
-
 import net.minecraftforge.fml.common.event.FMLInterModComms;
 import p455w0rd.danknull.inventory.slot.SlotDankNull;
 
@@ -19,8 +13,7 @@ public class ModIntegration {
     public static void preInit() {
         if (Loader.isModLoaded("theoneprobe")) {
             TOP.init();
-        } else {
-            DankNull.log.info("The One Probe integration: Disabled");
+            DankNull.log.info("The One Probe integration: Enabled");
         }
 
         // forcefully blacklist dank in cpw's Inventory Sorter to prevent dank
@@ -32,20 +25,24 @@ public class ModIntegration {
     public static void init() {
         if (Loader.isModLoaded("waila")) {
             WAILA.init();
-        } else {
-            DankNull.log.info("Waila Integation: Disabled");
+            DankNull.log.info("Waila Integation: Enabled");
         }
     }
 
     public static void postInit() {
         if (Loader.isModLoaded("mousetweaks")) {
             MouseTweaks.init();
+            DankNull.log.info("Mouse Tweaks integration: Enabled");
         }
+
         if (Loader.isModLoaded("itemscroller")) {
             ItemScroller.blackListSlots();
+            DankNull.log.info("Item Scroller integration: Enabled");
         }
+
         if (Loader.isModLoaded("bogosorter") && Loader.isModLoaded("modularui")) {
             BogoSorter.init();
+            DankNull.log.info("BogoSorter integration: Enabled");
         }
     }
 
