@@ -1,5 +1,6 @@
 package p455w0rd.danknull.client.render;
 
+import java.util.Collections;
 import java.util.List;
 
 import javax.vecmath.Matrix4f;
@@ -74,7 +75,7 @@ public class TESRDankNullDock extends TileEntitySpecialRenderer<TileDankNullDock
             }
         };
         event.getModelRegistry().putObject(ITEM_MODEL, new BakedModelWrapper<IBakedModel>(model) {
-            private final ItemOverrideList overrides = new ItemOverrideList() {
+            private final ItemOverrideList overrides = new ItemOverrideList(Collections.emptyList()) {
                 @Override
                 public IBakedModel handleItemState(final IBakedModel original, final ItemStack stack,
                         final World world, final EntityLivingBase entity) {

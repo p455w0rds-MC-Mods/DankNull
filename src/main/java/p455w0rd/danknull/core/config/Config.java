@@ -411,7 +411,7 @@ public final class Config {
     private static final boolean DEBUG_RESET = false;
 
     public static void load(final File configDirectory) {
-        final File configFile = new File(configDirectory, "DankVoidAlpha.cfg");
+        final File configFile = new File(configDirectory, "DankVoid.cfg");
 
         if (DEBUG_RESET) {
             try {

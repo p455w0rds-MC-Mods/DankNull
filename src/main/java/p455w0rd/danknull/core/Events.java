@@ -6,6 +6,7 @@ import net.minecraft.entity.item.EntityItem;
 import net.minecraft.entity.player.EntityPlayer;
 import net.minecraft.entity.player.EntityPlayerMP;
 import net.minecraft.entity.player.InventoryPlayer;
+import net.minecraft.inventory.Container;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraftforge.client.event.ModelRegistryEvent;
@@ -18,11 +19,13 @@ import net.minecraftforge.fml.client.event.ConfigChangedEvent;
 import net.minecraftforge.fml.common.Mod.EventBusSubscriber;
 import net.minecraftforge.fml.common.eventhandler.Event;
 import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
+import net.minecraftforge.fml.common.gameevent.PlayerEvent.PlayerLoggedOutEvent;
 import net.minecraftforge.fml.relauncher.Side;
 import net.minecraftforge.fml.relauncher.SideOnly;
 
 import p455w0rd.danknull.DankNull;
 import p455w0rd.danknull.client.gui.GuiDankNull;
+import p455w0rd.danknull.container.ContainerDankNull;
 import p455w0rd.danknull.core.config.Config;
 import p455w0rd.danknull.items.ItemDankNull;
 import p455w0rd.danknull.inventory.DankNullHandler;
@@ -96,6 +99,14 @@ public class Events {
         if (matchedDank) {
             entityStack.setCount(0);
             event.setResult(Event.Result.ALLOW);
+        }
+    }
+
+    @SubscribeEvent
+    public static void onPlayerLoggedOut(final PlayerLoggedOutEvent event) {
+        final Container container = event.player.openContainer;
+        if (container instanceof ContainerDankNull) {
+            ((ContainerDankNull) container).setAutoSortPaused(false);
         }
     }
 
