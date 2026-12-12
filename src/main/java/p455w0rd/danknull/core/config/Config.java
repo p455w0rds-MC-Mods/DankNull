@@ -5,6 +5,7 @@ import java.io.IOException;
 import java.io.UncheckedIOException;
 import java.nio.file.Files;
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Locale;
@@ -248,11 +249,13 @@ public final class Config {
         public static final class Formatting {
             public static final String CATEGORY = ToolTips.CATEGORY
                     + Configuration.CATEGORY_SPLITTER + "formatting";
-            public static final String HEADER_CATEGORY = CATEGORY
+            public static final String GENERIC_CATEGORY = CATEGORY
+                    + Configuration.CATEGORY_SPLITTER + "generic";
+            public static final String HEADER_CATEGORY = GENERIC_CATEGORY
                     + Configuration.CATEGORY_SPLITTER + "header";
-            public static final String HINT_CATEGORY = CATEGORY
+            public static final String HINT_CATEGORY = GENERIC_CATEGORY
                     + Configuration.CATEGORY_SPLITTER + "hint";
-            public static final String HINT_VALUE_CATEGORY = CATEGORY
+            public static final String HINT_VALUE_CATEGORY = GENERIC_CATEGORY
                     + Configuration.CATEGORY_SPLITTER + "hintvalue";
 
             public static final String TIER_COLOR = "tier";
@@ -449,12 +452,16 @@ public final class Config {
 
         config.setCategoryLanguageKey(Misc.CATEGORY, "config.dankVoid.misc");
         config.setCategoryLanguageKey(Legacy.CATEGORY, "config.dankVoid.legacy");
+        config.getCategory(Legacy.CATEGORY).setPropertyOrder(new ArrayList<>(Arrays.asList(
+                "displayName", Legacy.HUD, "tooltips", "onlyCycleBlocks", "superShine", "glint", "glintSlow")));
         config.setCategoryLanguageKey(Hud.CATEGORY, "config.dankVoid.hud");
         config.setCategoryLanguageKey(Hud.POSITION_CATEGORY, "config.dankVoid.hud.position");
         config.setCategoryLanguageKey(Integration.CATEGORY, "config.dankVoid.integration");
         config.setCategoryLanguageKey(MouseTweaks.CATEGORY, "config.dankVoid.integration.mouseTweaks");
         config.setCategoryLanguageKey(ToolTips.CATEGORY, "config.dankVoid.tooltips");
         config.setCategoryLanguageKey(ToolTips.Formatting.CATEGORY, "config.dankVoid.tooltips.formatting");
+        config.setCategoryLanguageKey(ToolTips.Formatting.GENERIC_CATEGORY,
+                "config.dankVoid.tooltips.formatting.generic");
         config.setCategoryLanguageKey(ToolTips.Formatting.HEADER_CATEGORY,
                 "config.dankVoid.tooltips.formatting.header");
         config.setCategoryLanguageKey(ToolTips.Formatting.HINT_CATEGORY,

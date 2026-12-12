@@ -5,6 +5,7 @@
 # Categorie
 
 config.dankVoid.misc=Varie
+config.dankVoid.misc.tooltip=Impostazioni varie
 config.dankVoid.legacy=Impostazioni classiche
 config.dankVoid.legacy.tooltip=Modifica le opzioni legate alla mod originale
 config.dankVoid.hud=HUD
@@ -26,6 +27,8 @@ config.dankVoid.tooltips=Descrizioni
 config.dankVoid.tooltips.tooltip=Personalizza le descrizioni
 config.dankVoid.tooltips.formatting=Formattazione
 config.dankVoid.tooltips.formatting.tooltip=Personalizza l'aspetto delle descrizioni
+config.dankVoid.tooltips.formatting.generic=Generale
+config.dankVoid.tooltips.formatting.generic.tooltip=Personalizza la formattazione generale delle descrizioni
 config.dankVoid.tooltips.formatting.header=Intestazione
 config.dankVoid.tooltips.formatting.header.tooltip=Personalizza le intestazioni delle sezioni
 config.dankVoid.tooltips.formatting.hint=Suggerimento
@@ -172,7 +175,7 @@ config.dankVoid.tooltips.visibility.oreDict.keybind=Scorciatoia del dizionario d
 config.dankVoid.tooltips.visibility.oreDict.keybind.tooltip=Quando mostrare la scorciatoia del dizionario dei minerali
 
 config.dankVoid.tooltips.visibility.ghost.delete=Suggerimento di rimozione
-config.dankVoid.tooltips.visibility.ghost.delete.tooltip=Quando mostrare il suggerimento per rimuovere con un clic
+config.dankVoid.tooltips.visibility.ghost.delete.tooltip=Quando mostrare il suggerimento per rimuovere con il tasto destro
 
 config.dankVoid.tooltips.visibility.sort.autoSort=Ordinamento automatico
 config.dankVoid.tooltips.visibility.sort.autoSort.tooltip=Quando mostrare la descrizione dell'ordinamento automatico

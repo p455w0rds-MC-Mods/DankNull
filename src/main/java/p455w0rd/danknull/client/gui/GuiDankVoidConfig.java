@@ -19,6 +19,9 @@ import net.minecraftforge.fml.client.config.IConfigElement;
 import net.minecraftforge.fml.common.Loader;
 import p455w0rd.danknull.DankNull;
 import p455w0rd.danknull.core.config.Config;
+import p455w0rd.danknull.core.config.Config.ToolTips;
+import p455w0rd.danknull.core.config.Config.ToolTips.Formatting;
+import p455w0rd.danknull.core.config.Config.ToolTips.Visibility;
 
 public class GuiDankVoidConfig extends GuiConfig {
 
@@ -40,10 +43,10 @@ public class GuiDankVoidConfig extends GuiConfig {
             }
         }
         final List<IConfigElement> elements = new ArrayList<>();
-        elements.add(new ConfigElement(config.getCategory(Config.Misc.CATEGORY)));
         elements.add(new ConfigElement(config.getCategory(Config.Legacy.CATEGORY)));
-        elements.add(new ConfigElement(config.getCategory(Config.ToolTips.CATEGORY)));
-        elements.add(new ConfigElement(config.getCategory(Config.Hud.CATEGORY)));
+        elements.add(new ConfigElement(config.getCategory(Config.Misc.CATEGORY)));
+        elements.add(new ConfigElement(config.getCategory(Config.Hud.CATEGORY)).listCategoriesFirst(false));
+        elements.add(getToolTipElements(config));
         final ConfigCategory integration = config.getCategory(Config.Integration.CATEGORY);
         final List<IConfigElement> installedIntegrations = new ArrayList<>();
         for (final ConfigCategory category : integration.getChildren()) {
@@ -57,6 +60,28 @@ public class GuiDankVoidConfig extends GuiConfig {
                     installedIntegrations));
         }
         return elements;
+    }
+
+    private static IConfigElement getToolTipElements(final Configuration config) {
+        final IConfigElement formatting = orderedCategory(config.getCategory(Formatting.CATEGORY),
+                new ConfigElement(config.getCategory(Formatting.Count.CATEGORY)),
+                new ConfigElement(config.getCategory(Formatting.Dyed.CATEGORY)),
+                new ConfigElement(config.getCategory(Formatting.Ghost.CATEGORY)),
+                new ConfigElement(config.getCategory(Formatting.GENERIC_CATEGORY)));
+        final IConfigElement visibility = orderedCategory(config.getCategory(Visibility.CATEGORY),
+                new ConfigElement(config.getCategory(Visibility.Misc.CATEGORY)),
+                new ConfigElement(config.getCategory(Visibility.Count.CATEGORY)),
+                new ConfigElement(config.getCategory(Visibility.Extraction.CATEGORY)),
+                new ConfigElement(config.getCategory(Visibility.Placement.CATEGORY)),
+                new ConfigElement(config.getCategory(Visibility.OreDict.CATEGORY)),
+                new ConfigElement(config.getCategory(Visibility.Selection.CATEGORY)),
+                new ConfigElement(config.getCategory(Visibility.Sort.CATEGORY)),
+                new ConfigElement(config.getCategory(Visibility.Ghost.CATEGORY)));
+        return orderedCategory(config.getCategory(ToolTips.CATEGORY), formatting, visibility);
+    }
+
+    private static IConfigElement orderedCategory(final ConfigCategory category, final IConfigElement... children) {
+        return new DummyCategoryElement(category.getName(), category.getLanguagekey(), Arrays.asList(children));
     }
 
     public static class ReversibleCycleEntry extends GuiConfigEntries.SelectValueEntry {

@@ -5,6 +5,7 @@
 # Categories
 
 config.dankVoid.misc=Misc
+config.dankVoid.misc.tooltip=Miscellaneous settings
 config.dankVoid.legacy=Legacy
 config.dankVoid.legacy.tooltip=Toggle settings related to the original mod
 config.dankVoid.hud=HUD
@@ -26,6 +27,8 @@ config.dankVoid.tooltips=ToolTips
 config.dankVoid.tooltips.tooltip=Customize tooltips
 config.dankVoid.tooltips.formatting=Formatting
 config.dankVoid.tooltips.formatting.tooltip=Customize the appearance of tooltips
+config.dankVoid.tooltips.formatting.generic=Generic
+Config.dankVoid.tooltips.formatting.generic.tooltip=Customize generic tooltip formatting
 config.dankVoid.tooltips.formatting.header=Header
 config.dankVoid.tooltips.formatting.header.tooltip=Customize section headers
 config.dankVoid.tooltips.formatting.hint=Hint
@@ -172,7 +175,7 @@ config.dankVoid.tooltips.visibility.oreDict.keybind=Ore Dictionary Keybind
 config.dankVoid.tooltips.visibility.oreDict.keybind.tooltip=When the Ore Dictionary shortcut is displayed
 
 config.dankVoid.tooltips.visibility.ghost.delete=Delete Hint
-config.dankVoid.tooltips.visibility.ghost.delete.tooltip=When the Click to Delete hint is displayed
+config.dankVoid.tooltips.visibility.ghost.delete.tooltip=When the Right Click to Delete hint is displayed
 
 config.dankVoid.tooltips.visibility.sort.autoSort=Auto Sort
 config.dankVoid.tooltips.visibility.sort.autoSort.tooltip=When the Auto Sort tooltip is displayed

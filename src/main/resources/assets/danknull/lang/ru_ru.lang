@@ -5,6 +5,7 @@
 # Категории
 
 config.dankVoid.misc=Разное
+config.dankVoid.misc.tooltip=Прочие настройки
 config.dankVoid.legacy=Классические настройки
 config.dankVoid.legacy.tooltip=Изменить настройки, связанные с оригинальным модом
 config.dankVoid.hud=HUD
@@ -26,6 +27,8 @@ config.dankVoid.tooltips=Подсказки
 config.dankVoid.tooltips.tooltip=Настроить подсказки
 config.dankVoid.tooltips.formatting=Оформление
 config.dankVoid.tooltips.formatting.tooltip=Настроить внешний вид подсказок
+config.dankVoid.tooltips.formatting.generic=Общее
+config.dankVoid.tooltips.formatting.generic.tooltip=Настроить общее оформление подсказок
 config.dankVoid.tooltips.formatting.header=Заголовок
 config.dankVoid.tooltips.formatting.header.tooltip=Настроить заголовки разделов
 config.dankVoid.tooltips.formatting.hint=Указание
@@ -172,7 +175,7 @@ config.dankVoid.tooltips.visibility.oreDict.keybind=Клавиша словар�
 config.dankVoid.tooltips.visibility.oreDict.keybind.tooltip=Когда показывать сочетание клавиш для словаря руд
 
 config.dankVoid.tooltips.visibility.ghost.delete=Указание об удалении
-config.dankVoid.tooltips.visibility.ghost.delete.tooltip=Когда показывать указание об удалении щелчком
+config.dankVoid.tooltips.visibility.ghost.delete.tooltip=Когда показывать указание об удалении правой кнопкой мыши
 
 config.dankVoid.tooltips.visibility.sort.autoSort=Автосортировка
 config.dankVoid.tooltips.visibility.sort.autoSort.tooltip=Когда показывать подсказку об автосортировке

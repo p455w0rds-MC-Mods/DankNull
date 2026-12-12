@@ -5,6 +5,7 @@
 # 분류
 
 config.dankVoid.misc=기타
+config.dankVoid.misc.tooltip=기타 설정입니다
 config.dankVoid.legacy=기존 방식
 config.dankVoid.legacy.tooltip=원본 모드와 관련된 옵션을 변경합니다
 config.dankVoid.hud=HUD
@@ -26,6 +27,8 @@ config.dankVoid.tooltips=툴팁
 config.dankVoid.tooltips.tooltip=툴팁을 꾸밉니다
 config.dankVoid.tooltips.formatting=서식
 config.dankVoid.tooltips.formatting.tooltip=툴팁의 모양을 꾸밉니다
+config.dankVoid.tooltips.formatting.generic=일반
+config.dankVoid.tooltips.formatting.generic.tooltip=일반 툴팁 서식을 꾸밉니다
 config.dankVoid.tooltips.formatting.header=제목
 config.dankVoid.tooltips.formatting.header.tooltip=섹션 제목을 꾸밉니다
 config.dankVoid.tooltips.formatting.hint=안내
@@ -172,7 +175,7 @@ config.dankVoid.tooltips.visibility.oreDict.keybind=광물 사전 단축키
 config.dankVoid.tooltips.visibility.oreDict.keybind.tooltip=광물 사전 단축키 안내를 표시할 조건입니다
 
 config.dankVoid.tooltips.visibility.ghost.delete=삭제 안내
-config.dankVoid.tooltips.visibility.ghost.delete.tooltip=클릭 삭제 안내를 표시할 조건입니다
+config.dankVoid.tooltips.visibility.ghost.delete.tooltip=우클릭 삭제 안내를 표시할 조건입니다
 
 config.dankVoid.tooltips.visibility.sort.autoSort=자동 정렬
 config.dankVoid.tooltips.visibility.sort.autoSort.tooltip=자동 정렬 툴팁을 표시할 조건입니다
